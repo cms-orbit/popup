@@ -18,13 +18,13 @@ use Illuminate\Support\Carbon;
  * and presentation columns (started_at, ended_at, ignore_days, show_title,
  * styles) live on the popups table.
  *
- * @property string|null $title
- * @property string|null $content
- * @property int|null $ignore_days
- * @property bool $show_title
+ * @property string|null               $title
+ * @property string|null               $content
+ * @property int|null                  $ignore_days
+ * @property bool                      $show_title
  * @property array<string, mixed>|null $styles
- * @property Carbon|null $started_at
- * @property Carbon|null $ended_at
+ * @property Carbon|null               $started_at
+ * @property Carbon|null               $ended_at
  */
 class Popup extends DocumentModel
 {
@@ -38,18 +38,18 @@ class Popup extends DocumentModel
      * @var array<string, string>
      */
     protected $casts = [
-        'read_count' => 'integer',
+        'read_count'    => 'integer',
         'comment_count' => 'integer',
-        'assent_count' => 'integer',
+        'assent_count'  => 'integer',
         'dissent_count' => 'integer',
-        'ignore_days' => 'integer',
-        'show_title' => 'boolean',
-        'styles' => 'array',
-        'is_notice' => 'boolean',
-        'is_secret' => 'boolean',
-        'approved' => 'integer',
-        'started_at' => 'datetime',
-        'ended_at' => 'datetime',
+        'ignore_days'   => 'integer',
+        'show_title'    => 'boolean',
+        'styles'        => 'array',
+        'is_notice'     => 'boolean',
+        'is_secret'     => 'boolean',
+        'approved'      => 'integer',
+        'started_at'    => 'datetime',
+        'ended_at'      => 'datetime',
     ];
 
     public function documentType(): string

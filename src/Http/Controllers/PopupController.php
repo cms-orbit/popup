@@ -24,12 +24,12 @@ class PopupController extends Controller
             ->orderByDesc('popups.started_at')
             ->get()
             ->map(fn (Popup $popup): array => [
-                'id' => $popup->getKey(),
-                'title' => $popup->getAttribute('title'),
-                'content' => $popup->getAttribute('content'),
-                'show_title' => (bool) $popup->getAttribute('show_title'),
+                'id'          => $popup->getKey(),
+                'title'       => $popup->getAttribute('title'),
+                'content'     => $popup->getAttribute('content'),
+                'show_title'  => (bool) $popup->getAttribute('show_title'),
                 'ignore_days' => $popup->getAttribute('ignore_days'),
-                'styles' => $popup->getAttribute('styles') ?? [],
+                'styles'      => $popup->getAttribute('styles') ?? [],
             ])
             ->all();
 

@@ -20,14 +20,14 @@ class PopupFactory extends Factory
     public function definition(): array
     {
         return [
-            'title' => $this->faker->sentence(),
-            'content' => $this->faker->paragraph(),
+            'title'       => $this->faker->sentence(),
+            'content'     => $this->faker->paragraph(),
             'ignore_days' => 3,
-            'show_title' => true,
-            'styles' => ['width' => 420, 'position' => 'center'],
-            'approved' => 30,
-            'started_at' => now()->subDay(),
-            'ended_at' => now()->addDays(30),
+            'show_title'  => true,
+            'styles'      => ['width' => 420, 'position' => 'center'],
+            'approved'    => 30,
+            'started_at'  => now()->subDay(),
+            'ended_at'    => now()->addDays(30),
         ];
     }
 
@@ -38,7 +38,7 @@ class PopupFactory extends Factory
     {
         return $this->state(fn (): array => [
             'started_at' => now()->subDays(30),
-            'ended_at' => now()->subDay(),
+            'ended_at'   => now()->subDay(),
         ]);
     }
 
@@ -49,7 +49,7 @@ class PopupFactory extends Factory
     {
         return $this->state(fn (): array => [
             'started_at' => now()->addDays(3),
-            'ended_at' => now()->addDays(30),
+            'ended_at'   => now()->addDays(30),
         ]);
     }
 }
